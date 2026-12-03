@@ -1,0 +1,21 @@
+{
+  "type": "TROJAN",
+  "name": "Default Client (Trojan)-yougour gmail",
+  "trojanTunnelConfig": {
+    "v2rayConfig": {
+      "host": "youtube.com",
+      "port": 443,
+      "uuid": "f3c8b6a2-1d9e-4c7b-a5f0-8e2d4b6c9a31",
+      "transportNetwork": "Websocket",
+      "serverNameIndication": "youtube.com",
+      "wsPath": "/by_moon_trojan",
+      "wsHeaderHost": "gcp5-moon-panel-738525337195.europe-west2.run.app"
+    },
+    "injectConfig": {
+      "mode": "PROXY",
+      "proxyHost": "34.43.46.91",
+      "proxyPort": 80,
+      "payload": "CONNECT [host_port] HTTP/1.1[crlf]Host: youtubekids.com[crlf]X-Online-Host: youtubekids.com[crlf]Connection: Keep-Alive[crlf]User-Agent: Mozilla/5.0[crlf][crlf]"
+    }
+  }
+}
