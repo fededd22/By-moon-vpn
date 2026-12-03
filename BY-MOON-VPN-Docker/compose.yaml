@@ -1,0 +1,5 @@
+services:
+  apk-builder:
+    build: .
+    volumes:
+      - .:/workspace
